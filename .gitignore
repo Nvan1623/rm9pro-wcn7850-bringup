@@ -1,0 +1,9 @@
+# never commit these
+*.tlv
+*.bin
+*.img
+*.log
+*trace*.txt
+bridge_log.txt
+__pycache__/
+*.pyc
